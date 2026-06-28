@@ -1,5 +1,7 @@
 # EmotionSense AI — Emotion Intelligence Platform 🧠🎙️📷
+## 🌐 Live Demo
 
+https://emotionsense-ai-demo.streamlit.app/
 Welcome to **EmotionSense AI**, a professional-grade multi-modal AI Emotion Intelligence Platform. This application analyzes emotional tones from three modalities: **Text input**, **Microphone voice recording**, and **Webcam facial expression snapshots**.
 
 It features an elegant glassmorphism user interface, persistent SQLite-backed database logs, automated language translation for multilingual inputs (English, Hindi, Telugu), personalized coping recommendations, and downloadable PDF intelligence reports.
