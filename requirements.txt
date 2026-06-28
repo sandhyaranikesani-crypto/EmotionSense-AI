@@ -8,3 +8,5 @@ speechrecognition
 deep-translator
 reportlab
 pillow
+numpy
+sentencepiece
