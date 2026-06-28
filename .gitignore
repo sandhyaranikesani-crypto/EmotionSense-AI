@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+emotion_history.csv
+emotion_records.db
+.venv/
+venv/
+.env
